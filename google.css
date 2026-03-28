@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(255, 255, 255);
+    margin-top: 50px;
+}
+.main{
+margin-top: 200px;
+}
+.photologo{   
+   margin-left: auto;
+   margin-right: auto;
+    display: block;
+    width: 300px;
+}
+.inputfield{
+    padding-bottom: 10px;
+    padding-top:10px ;
+    padding-right: 30px;
+    padding-left: 30px;
+     margin-left: auto;
+     margin-right: auto;
+    display: block;
+    width :400px;
+    line-height: 24px;
+    border-radius: 24pt;
+    border: 1px solid hsl(0, 9%, 69%);
+}
+.inline{
+    display: flex;
+    justify-content: center;   
+}  
+.btn{
+    padding-top: 5pt;
+    padding-bottom: 5pt;
+    padding-right: 10pt;
+    padding-left: 10pt;
+    border-radius: 24pt;
+    background-color: #ffffff;
+    color:#403e3e;
+    font-weight: bolder;
+    border: 2px solid hsl(0, 9%, 69%);
+    margin-right: 10px;
+    margin-top: 30px;
+       
+}
+
